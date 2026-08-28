@@ -1,0 +1,6 @@
+{
+  "name": "AutoInstaller Generator",
+  "description": "Generatore di script per l'installazione silente di software su Windows tramite Winget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
